@@ -1,0 +1,22 @@
+<resources>
+        <!-- Your app's name, probably already here -->
+        <string name="app_name">FirebaseAuth</string>
+
+        <!-- STRINGS FOR LOGIN AND REGISTER SCREENS -->
+        <string name="login">Login</string>
+        <string name="register">Register</string>
+        <string name="email">Email</string>
+        <string name="password">Password</string>
+        <string name="click_to_register">Don\'t have an account? Click to Register</string>
+        <string name="click_to_login">Already have an account? Click to Login</string>
+
+        <!-- STRINGS FOR MAIN ACTIVITY -->
+        <string name="welcome">Welcome!</string>
+        <string name="logout">Logout</string>
+        <string name="resend_code">Resend Code</string>
+        <string name="enter_the_6_digit_verification_code_sent_to_your_email_address">Enter the 6-digit verification code sent to your email address</string>
+        <string name="verify_your_email_address">Verify Your Email Address</string>
+        <string name="verify_email">Verify Email</string>
+        <string name="want_to_change_your_email_address_change_here">Want to Change Your Email Address? Change Here</string>
+
+</resources>
